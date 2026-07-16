@@ -1,0 +1,17 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+
+## Rider / VS / VS Code
+.idea/
+.vs/
+*.swp
+
+## OS
+.DS_Store
+
+## Secrets
+appsettings.*.local.json
+.env
